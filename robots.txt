@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leowestcott.github.io/Innov8Projects/sitemap.xml
